@@ -11,7 +11,8 @@ rescue_windows.py - This is a script to bring off-screen windows application's U
     python rescue_windows.py --verbose    # print every window considered
 
 # Screenshot:
-    <img width="1273" height="292" alt="image" src="https://github.com/user-attachments/assets/2ee2fae1-73ac-45cf-bf25-731ba05bb92c" />
+
+<img width="1273" height="292" alt="image" src="https://github.com/user-attachments/assets/2ee2fae1-73ac-45cf-bf25-731ba05bb92c" />
 
 # Notes:
   * No third-party packages needed (pure ctypes).
